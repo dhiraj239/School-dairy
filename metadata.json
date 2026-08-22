@@ -1,0 +1,6 @@
+{
+  "name": "School Diary App",
+  "description": "Enterprise School Diary platform featuring multi-role institutional management, Stage 24 Monitoring & Backups, and Stage 25 Production Deployment & Go-Live (PRD Sections 56, 86, MVP Phase 7).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
